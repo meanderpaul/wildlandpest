@@ -30,7 +30,6 @@ NAV = [
     ("/mobile/", "Mobile"),
     ("/standalone/", "Standalone apps"),
     ("/roadmap/", "Roadmap"),
-    ("/scanner/", "Coming soon"),
     ("/faq/", "FAQ"),
 ]
 
