@@ -29,6 +29,7 @@ NAV = [
     ("/baio/", "BAIO"),
     ("/mobile/", "Mobile"),
     ("/standalone/", "Standalone apps"),
+    ("/compare/", "Compare"),
     ("/roadmap/", "Roadmap"),
     ("/faq/", "FAQ"),
 ]
