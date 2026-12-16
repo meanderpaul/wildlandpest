@@ -113,6 +113,14 @@
             <li>Your office network: if you use BAIO on more than one PC, or let technicians use Phone Access for inventory, BAIO exchanges your business records with your own devices on your local network. This data does not pass through Wildland Pest Systems.</li>
             <li>Optional cloud sync for bait stations: if you turn on bait station sync and enter your own cloud server address and keys, BAIO sends customer names, addresses and station details to the server you configured. You control that server and its data.</li>
         </ul>
+        <h2 class="text-xl font-bold text-white pt-4">QuickBooks Online connection</h2>
+        <p>If you choose to connect BAIO to QuickBooks Online, you sign in with Intuit and approve the connection. BAIO then reads your QuickBooks company name and employee list (names and QuickBooks employee IDs) so it can match your BAIO employees, and sends employee hours to QuickBooks as time entries. BAIO does not read or send bank, card, customer, tax, or payroll deduction data, and does not move money.</p>
+        <ul class="list-disc pl-5 space-y-2">
+            <li>Wildland Pest Systems runs a small sign-in service (qbo.wildlandpest.com) that only completes Intuit's sign-in and passes your access tokens back to your PC. It stores nothing: no tokens, no QuickBooks data, no employee data.</li>
+            <li>Your access tokens are stored on your own PC, encrypted with Windows. Employee hours go directly from your PC to Intuit over HTTPS, not through our service.</li>
+            <li>We use QuickBooks data only to provide this connection. We do not sell it, share it, use it for advertising, or use it to train AI models.</li>
+            <li>You can disconnect at any time with the Disconnect button in BAIO, which removes the stored tokens from your PC and asks Intuit to revoke access. You can also remove BAIO from your QuickBooks company under Apps at any time.</li>
+        </ul>
         <h2 class="text-xl font-bold text-white pt-4">Website analytics</h2>
         <p>The wildlandpest.com website uses two analytics services to see how many people visit and which pages they view. This applies to the website only, not to BAIO itself.</p>
         <ul class="list-disc pl-5 space-y-2">
@@ -145,6 +153,7 @@
             <a href="/download/" class="hover:text-white">Download</a>
             <a href="/contact/" class="hover:text-white">Contact</a>
             <a href="/privacy/" class="hover:text-white">Privacy</a>
+            <a href="/terms/" class="hover:text-white">Terms</a>
         </div>
     </div>
 </footer>
