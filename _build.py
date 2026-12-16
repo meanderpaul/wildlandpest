@@ -28,6 +28,7 @@ SRC = ROOT / "_src"
 NAV = [
     ("/baio/", "BAIO"),
     ("/mobile/", "Mobile"),
+    ("/ledgerdesk/", "LedgerDesk"),
     ("/standalone/", "Standalone apps"),
     ("/compare/", "Compare"),
     ("/roadmap/", "Roadmap"),
