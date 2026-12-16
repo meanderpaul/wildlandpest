@@ -23,12 +23,40 @@ path: /mobile/
     </div>
 </section>
 
-<section class="py-20 bg-ink-900 border-t border-white/5">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+<section id="early-access" class="py-20 bg-ink-900 border-t border-white/5">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-10">
         <div>
-            <h2 class="text-2xl sm:text-3xl font-bold text-white">Want it the day it launches?</h2>
-            <p class="mt-2 text-gray-400">Send a note and we'll tell you when BAIO Mobile is on Google Play.</p>
+            <p class="font-mono text-xs uppercase tracking-[.2em] text-moss-400 mb-3">Early access</p>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white">Try BAIO Mobile before it launches</h2>
+            <p class="mt-4 text-gray-400">BAIO Mobile is in testing. Sign up with the Google account email you use on Google Play, and we'll send you a link to join the test on Google Play.</p>
+            <ul class="mt-6 space-y-3 text-sm text-gray-300">
+                <li class="flex gap-3"><i data-lucide="monitor" class="w-5 h-5 text-moss-400 shrink-0"></i><span>Needs the BAIO desktop program running on your office PC. The app gets its data from BAIO.</span></li>
+                <li class="flex gap-3"><i data-lucide="smartphone" class="w-5 h-5 text-moss-400 shrink-0"></i><span>Android phones only for now, through Google Play.</span></li>
+                <li class="flex gap-3"><i data-lucide="hammer" class="w-5 h-5 text-moss-400 shrink-0"></i><span>It's a test version, so expect rough edges.</span></li>
+            </ul>
         </div>
-        <a href="/contact/" class="bg-moss-500 hover:bg-moss-400 text-ink-950 font-semibold px-6 py-3 rounded-md inline-flex items-center gap-2">Get notified <i data-lucide="bell" class="w-4 h-4"></i></a>
+        <form id="early-access-form" class="space-y-4">
+            <label class="block text-sm"><span class="text-gray-400">Google Play email</span><input id="play-email" type="email" required autocomplete="email" placeholder="the Google account on your phone" class="mt-1 w-full rounded-md bg-ink-950 border border-white/10 px-3 py-2.5 text-white focus:border-moss-400 focus:outline-none"></label>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <label class="block text-sm"><span class="text-gray-400">Name</span><input id="ea-name" required class="mt-1 w-full rounded-md bg-ink-950 border border-white/10 px-3 py-2.5 text-white focus:border-moss-400 focus:outline-none"></label>
+                <label class="block text-sm"><span class="text-gray-400">Company</span><input id="ea-company" class="mt-1 w-full rounded-md bg-ink-950 border border-white/10 px-3 py-2.5 text-white focus:border-moss-400 focus:outline-none"></label>
+            </div>
+            <label class="flex gap-3 text-sm text-gray-300"><input id="ea-baio" type="checkbox" required class="mt-1 accent-moss-500"><span>I use, or will set up, the BAIO desktop program on a Windows PC.</span></label>
+            <button type="submit" class="w-full bg-moss-500 hover:bg-moss-400 text-ink-950 font-semibold py-3 rounded-md">Request early access</button>
+            <p class="text-xs text-gray-500">We use this email only to send your Google Play test invite. Submitting opens your email app with the request filled in, ready to send.</p>
+        </form>
     </div>
 </section>
+
+<!-- @scripts -->
+<script>
+    document.getElementById('early-access-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const email = document.getElementById('play-email').value.trim();
+        const name = document.getElementById('ea-name').value.trim();
+        const company = document.getElementById('ea-company').value.trim();
+        const subject = encodeURIComponent('BAIO Mobile early access');
+        const body = `Google Play email: ${email}\nName: ${name}\nCompany: ${company}\nUses BAIO desktop: yes`;
+        window.location.href = `mailto:Paulr@wildlandpest.com?subject=${subject}&body=${encodeURIComponent(body)}`;
+    });
+</script>
